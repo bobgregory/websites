@@ -39,7 +39,7 @@
                 <div class="dashed"></div>
             <h2>Small Title</h2>
                 <aside>
-                    <img src="../../sources/whereverimageis"/>
+                    <img src="../../sources/icon1024.png"/>
                 </aside>
             <p1>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In pharetra luctus porttitor. Nam ornare feugiat commodo. Donec sed nisl elit. Vivamus gravida lorem a viverra finibus. Donec vulputate sem in ultrices consectetur. Nam id neque ac arcu consectetur sodales. Suspendisse elementum quam nunc, vitae finibus augue sagittis a. Suspendisse posuere velit quis ultrices pulvinar. Nulla efficitur, metus in aliquam faucibus, nisi nulla tincidunt eros, et blandit nisi libero ac purus. Phasellus interdum ex vel aliquet ornare. Mauris vel tortor sit amet orci viverra elementum. 
